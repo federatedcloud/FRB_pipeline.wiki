@@ -5,6 +5,6 @@
 
 # Medium Priority
 * Error checking of input parameters
-* *  i.e. check that the ranges of the inputs to `prepsubband` make sense instead of letting it segfault
+    *  i.e. check that the ranges of the inputs to `prepsubband` make sense instead of letting it segfault
 
 # Lowest Priority
