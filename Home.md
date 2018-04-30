@@ -7,3 +7,4 @@ Useful Links:
 * [PRESTO Github](https://github.com/scottransom/presto)
 * [PRESTO Tutorial](https://www.cv.nrao.edu/~sransom/PRESTO_search_tutorial.pdf)
 * [PRESTO Homepage](https://www.cv.nrao.edu/~sransom/presto/)
+* [Python4Astronomers (plotting)](https://python4astronomers.github.io/intro/quick-tour.html)
