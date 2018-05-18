@@ -1,6 +1,5 @@
 # Highest Priority
-* Combine all the steps into a single pipeline script for reproducing the Laura Spitler modulation index
-* Setting a modulation index threshold
+* Set a modulation index threshold
 * Produce dynamic spectrum plots (with guiding dispersion sweep lines) for the best candidates
     * This code is already written, just implement in pipeline
 * Updated pipeline design requirements
