@@ -1,6 +1,8 @@
 For all of the below examples, replace the name **joe** with your name or some other unique name.
 
 # Basic github steps
+If you have not already read [this github tutorial](http://rogerdudler.github.io/git-guide/) you should do so before proceeding.
+
 ## Clone the repository
 On our container, go to `/mnt/data1` and create a directory where you want to store the code.  For example,
 
