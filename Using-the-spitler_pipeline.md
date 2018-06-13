@@ -62,10 +62,12 @@ It will be **necessary** to do this _every_ run to change the `basename` if you 
     search_dir = "/mnt/data1/joe/output/test1/"
 
 ### Processing Steps
-
+These are binary defines where `0` means don't run and `1` means run.  Each step has a basic description in the comments.  Edit these _per run_ to turn on/off the functionality you want.
 
 ### Script Locations
+As of right now, the version of PRESTO on the container is newer than the version that was used in the PALFA2 pipeline that was modified by Laura Spitler, so we have to use an older version of `single_pulse_search.py` with some modifications so that we get the correct output for the modulation index calculation to use.  This modified script `mod_sp.py` is included in the spitler_pipeline, so you should modify this path to your version of the script.
 
+The `palfa_mi` path is the modulation index calculation.  It shouldn't need to be modified unless you want it to be.
 
 ### Processing Parameters
 #### PRESTO Command Parameters
@@ -73,8 +75,8 @@ These parameters serve as inputs and flags for PRESTO commands.  These will need
     rfifind
 This will produce informative output about the functionality and options for `rfifind`
 
-#### Maskdata and Modulation Index
-
+#### Maskdata
+These are flags used when calling `mask_data`, the modified version of `prepdata`.  These shouldn't need to be modified unless you want to do something different than the normal spitler_pipeline processing.
 
 #### Plotting
 This area is currently under construction, so use at your own risk.
