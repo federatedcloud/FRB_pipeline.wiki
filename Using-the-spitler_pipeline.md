@@ -20,7 +20,7 @@ This is helpful if you are planning to make changes you will want to commit.  If
 ## Change git signature
 If you want to make any changes that you will commit, make sure to change the github username and email address so you get credit for your work.
 
-    git config user.name "joe lastname"
+    git config user.name "joe"
     git config user.email "joe@cornell.edu"
 
 ## Get the latest changes
