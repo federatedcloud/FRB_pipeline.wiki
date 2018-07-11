@@ -17,6 +17,23 @@
 ## Container
 
 
+## Pipeline Software
+1. Set-up
+* Pipeline reads a configuration file (config) provided by user
+* Set up directories based on config for candidate search
+
+2. Find and remove RFI (optional)
+
+
+3. Find Candidates
+
+
+4. Score Candidates
+
+
+5. Display Candidates
+
+
 # Specific Requirements
 
 ## External Interface
