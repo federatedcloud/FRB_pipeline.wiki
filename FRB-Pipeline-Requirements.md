@@ -62,8 +62,8 @@ Containerized so people can get the code easily to use elsewhere.  Cloud instanc
 
 ## Functional Requirements
 
-* 
-* 
+* Will be written in Python 3.6
+* Will be compatible with a recent version of PRESTO
 * 
 
 
