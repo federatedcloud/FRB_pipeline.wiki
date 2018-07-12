@@ -1,5 +1,5 @@
 # Table of Contents
-* [Definitions](#Definitions)
+* [Definitions](#definitions)
 * 
 * 
 * 
