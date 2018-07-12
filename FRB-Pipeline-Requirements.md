@@ -4,7 +4,10 @@ The detection of Fast Radio Bursts (FRBs) first began in 2007 when Duncan Lorime
 Laura Spitler discovered another FRB in Arecibo pulsar survey data during her time as a PhD student at Cornell University working with Jim Cordes and Shami Chatterjee.  She developed a modification to the PALFA2 pipeline to search for candidate single pulses within the data and calculate the modulation index to filter out candidates from RFI sources.  Her pipeline is now an established method to search for FRBs, and more methods continue to be explored.
 
 # Purpose
-A new software pipeline will be written to assist in the ...
+A new software pipeline will be written to assist researchers in searching for single pulse candidates amongst pulsar survey data and filtering those candidates based on their desired criteria.  Previous methods used in the PALFA2 pipeline and the methods that Laura Spitler developed will be made available as part of the pipeline.  The entire process of the pipeline with be configurable by the user for each search.  Existing algorithms and user-designed algorithms will be interchangeable, and the order of process steps will be defined by the user.  Furthermore, algorithms will be able to be tuned and adjusted to ideal search criteria by the user.  These features will enable continued searches for FRBs, as well as expand the possible types of searches that can be done.
+
+
+
 
 The proposed research is the provision of a data set and pipeline that can be searched, by members of PALFA and the astronomical community, for transient phenomena according to whatever templates they chose.
 
