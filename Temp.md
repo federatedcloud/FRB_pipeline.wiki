@@ -3,34 +3,27 @@ The detection of Fast Radio Bursts (FRBs) first began in 2007 when Duncan Lorime
 
 Laura Spitler discovered another FRB in Arecibo pulsar survey data during her time as a PhD student at Cornell University working with Jim Cordes and Shami Chatterjee.  
 
-Scott Ransom - PRESTO
+Laura's pipeline
+modulation index
 
-Robert Wharton
-Waller?
-
-The PALFA project searches for radio pulsars using the Arecibo Observatory, the world's largest telescope. 
-
-`rsw_pipeline` - Robert Wharton's pipeline as adapted from the [PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2) streamlined to search for single pulses.
-
-`spitler_pipeline` - A complete re-production of the [PALFA2 pipeline as adapted by Laura Spitler](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2), but based on the condensed [rsw_pipeline](https://github.com/federatedcloud/FRB_pipeline/tree/master/rsw_pipeline#rsw_pipeline).
 
 
 # Purpose
+A new software pipeline will be written to assist in the 
 
-The
-proposed research is the provision of a data set and pipeline that can be searched, by members of
-PALFA and the astronomical community, for transient phenomena according to whatever
-templates they chose.
 
-We will provide a pipeline to search the data,
-which takes as input templates for the events to be searched in the time-frequency plane, as an
-extension of the existing "single-pulse" search pipeline of Spitler and Cordes
+The proposed research is the provision of a data set and pipeline that can be searched, by members of PALFA and the astronomical community, for transient phenomena according to whatever templates they chose.
+
+We will provide a pipeline to search the data, which takes as input templates for the events to be searched in the time-frequency plane, as an extension of the existing "single-pulse" search pipeline of Spitler and Cordes
 
 # Definitions
-* Fast Radio Bursts (FRBs) - rare astrophysical phenomena that occur as transient high energy pulses or bursts in radio astronomy data
+* **Fast Radio Bursts (FRBs)** - rare astrophysical phenomena that occur as transient high energy pulses or bursts in radio astronomy data
 * **PRESTO** - 
 * **Modulation Index** - 
-* 
+
+* **[PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2)** - The PALFA project searches for radio pulsars using the Arecibo Observatory and a pipeline maintained by astronomers including Robert Wharton and Laura Spitler
+* **`rsw_pipeline`** - Robert Wharton's pipeline as adapted from the [PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2) streamlined to search for single pulses.
+* **`spitler_pipeline`** - A complete re-production of the [PALFA2 pipeline as adapted by Laura Spitler](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2), but based on the condensed [rsw_pipeline](https://github.com/federatedcloud/FRB_pipeline/tree/master/rsw_pipeline#rsw_pipeline).
 
 # System Overview
 
