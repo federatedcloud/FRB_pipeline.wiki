@@ -16,6 +16,7 @@ We will provide a pipeline to search the data, which takes as input templates fo
 
 # Definitions
 * **Fast Radio Bursts (FRBs)** - rare astrophysical phenomena that occur as transient high energy pulses or bursts in radio astronomy data
+* **Radio Frequency Interference (RFI)** - 
 * **[PRESTO](https://github.com/scottransom/presto)** (PulsaR Exploration and Search TOolkit) - a software suite developed by Scott Ransom for pulsar search and analysis
 * **Modulation Index** - normalized standard deviation of intensity across frequency
 * **Dynamic Spectrum** - intensity as a function of time and frequency
@@ -40,15 +41,12 @@ We will provide a pipeline to search the data, which takes as input templates fo
     * Pipeline detects interference and contaminated frequency channels 
     * Creates a mask that can be used to discard candidates that are RFI
 
-
 3. Find Candidates
     * Pipeline uses user-provided rules and specs to search for single pulses potentially caused by astrophysical sources
-
 
 4. Score Candidates
     * Pipeline inspects and classifies each of the found single pulse candidates
     * Calculates the modulation index as a way to rank the found candidates
-
 
 5. Display Candidates
     * Pipeline produces dynamic spectra for user inspection
@@ -64,10 +62,7 @@ On the cloud, github, and container will be on Docker Hub.
 ## Portability
 Containerized so people can get the code easily to use elsewhere.  Cloud instance doesn't need to move.
 
-this project is extensible to operation on data from other current
-telescopes, such as the Green Bank Telescope, the Jansky Very Large Array, the Parkes
-Observatory and others, in addition to the next generation of radio telescopes such as Meerkat and
-the Square Kilometer Array
+this project is extensible to operation on data from other current telescopes, such as the Green Bank Telescope, the Jansky Very Large Array, the Parkes Observatory and others, in addition to the next generation of radio telescopes such as Meerkat and the Square Kilometer Array
 
 ## Security
 
@@ -76,8 +71,7 @@ the Square Kilometer Array
 The raw dataset is currently 240TB, accumulated from 210,000 on-sky "beams"; a reduction by a factor of 2 in frequency resolution and 4 in time resolution is sufficient for discovering or confirming novel transient events with existing pipelines and will allow the dataset to be reduced to 30TB, with a corresponding eightfold reduction in processing time.  Additional data will accumulate at 3-5TB per year. 
 
 ## Performance
-processing a
-typical single 268s beam of the PALFA dataset will take 1-2 core-hours
+processing a typical single 268s beam of the PALFA dataset will take 1-2 core-hours
 
 ## Reliability
 
