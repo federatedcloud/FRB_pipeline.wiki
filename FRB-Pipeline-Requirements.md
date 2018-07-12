@@ -50,7 +50,7 @@ The software for this pipeline, including any necessary dependencies, will be av
     * Pipeline reads a configuration file (config) provided by user
     * Set up directories based on config for candidate search
 
-2. Find and remove RFI (optional)
+2. Find and Remove RFI (optional)
     * Pipeline detects interference and contaminated frequency channels 
     * Creates a mask that can be used to discard candidates that are RFI
 
@@ -95,26 +95,33 @@ The software for this pipeline, including any necessary dependencies, will be av
 
 ## Functional Requirements
 
+### Set-up
 * Must be written in Python 3.6
 * Must be compatible with a recent version of PRESTO
-* Must generate dynamic spectra for user inspection
-* Must operate on standard astrophysical data so as to be compatible with data from multiple telescopes
-* Must run on combined files
-** explain combined files?
-* Must include candidate metrics and implement them for candidate scoring
-* Must write selected candidates using a threshold based on user provided specs 
+* Must operate on various types of data:
+    * Standard astrophysical data (including psrfits)
+    * FITS files that need to be combined (such as Arecibo data)
+    * FITS files that have been combined
+* Must be modular
+    * a
+    * b
+* Must be configurable
+    * c
+    * d
+
+### Find and Remove RFI
+* e
+
+### Find Candidates
+* Must produce search results including candidate metrics
+
+### Score Candidates
+* Must write selected candidates using a threshold based on user provided specs
 * Must eliminate candidates caused by RFI 
 
-* Must be modular
-    *
-    * 
-
-* Must be configurable
-    * 
-    * 
-
-
-
-
-
-
+### Display Candidates
+Must optionally generate output for user inspection of candidates:
+    * Candidate metrics
+    * Candidate score (modulation index, etc.)
+    * Dynamic Spectra
+    * Plots
