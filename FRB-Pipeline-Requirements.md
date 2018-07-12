@@ -58,7 +58,9 @@ The software for this pipeline, including any necessary dependencies, will be av
 How users will access it on the cloud.
 
 ## Availability
-On the cloud, github, and container will be on Docker Hub.
+* An instance of the pipeline will be hosted on Aristotle for scientists to use on existing data to search for FRBs
+* All software written for the pipeline will be free and open source available on github
+* The container will be available on Docker Hub
 
 ## Portability
 Containerized so people can get the code easily to use elsewhere.  Cloud instance doesn't need to move.
