@@ -6,7 +6,7 @@
     * [Aristotle Federated Cloud](#aristotle-federated-cloud)
     * [Container](#container)
     * [Pipeline Software](#pipeline-software)
-* [Specific Requirements](#special-requirements)
+* [Specific Requirements](#specific-requirements)
     * [External Interface](#external-interface)
     * [Availability](#availability)
     * [Portability](#portability)
@@ -14,7 +14,7 @@
     * [Database](#database)
     * [Performance](#performance)
     * [Reliability](#reliability)
-    * [Maintainability](#maintainbility)
+    * [Maintainability](#maintainability)
     * [Functional Requirements](#functional-requirements)
 
 
