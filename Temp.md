@@ -70,7 +70,7 @@ the Square Kilometer Array
 
 
 ## Database
-
+The raw dataset is currently 240TB, accumulated from 210,000 on-sky "beams"; a reduction by a factor of 2 in frequency resolution and 4 in time resolution is sufficient for discovering or confirming novel transient events with existing pipelines and will allow the dataset to be reduced to 30TB, with a corresponding eightfold reduction in processing time.  Additional data will accumulate at 3-5TB per year. 
 
 ## Performance
 processing a
