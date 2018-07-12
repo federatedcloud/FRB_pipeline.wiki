@@ -128,13 +128,23 @@ The software for this pipeline, including any necessary dependencies, will be av
 ### Find and Remove RFI
 * Must optionally use the `rfifind` method from PRESTO
 * Must optionally generate a mask and/or masked dynamic spectra
+* Must optionally employ user-defined RFI search and removal
 
 ### Find Candidates
-* Must produce search results including candidate metrics
+* Must optionally use the `prepsubband` and `single_pulse_search` methods from PRESTO
+* Must optionally use the flood fill algorithm
+* Must optionally use the friend-of-friends algorith
+* Must be extensible to other candidate search algorithms
+* Must optionally employ user-defined candidate search(es)
+* Must produce and store search results (including candidate metrics) into a candidate list
 
 ### Score Candidates
-* Must write selected candidates using a threshold based on user provided specs
-* Must eliminate candidates caused by RFI 
+* Must eliminate candidates caused by RFI
+* Must optionally perform the modulation index calculation
+    * Must be able to write a masked dynamic spectra
+    * Must be able to combine `.singlepulse` files
+* Must be extensible to other candidate scoring algorithms
+* Must reduce selected candidates list based on method-defined or user-defined criteria
 
 ### Display Candidates
 * Must optionally generate output for user inspection of candidates:
