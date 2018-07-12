@@ -19,8 +19,8 @@
 
 ## Pipeline Software
 1. Set-up
-* Pipeline reads a configuration file (config) provided by user
-* Set up directories based on config for candidate search
+    * Pipeline reads a configuration file (config) provided by user
+    * Set up directories based on config for candidate search
 
 2. Find and remove RFI (optional)
 
