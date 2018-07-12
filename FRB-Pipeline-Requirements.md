@@ -17,9 +17,10 @@ We will provide a pipeline to search the data, which takes as input templates fo
 # Definitions
 * **Fast Radio Bursts (FRBs)** - rare astrophysical phenomena that occur as transient high energy pulses or bursts in radio astronomy data
 * **Radio Frequency Interference (RFI)** - 
-* **[PRESTO](https://github.com/scottransom/presto)** (PulsaR Exploration and Search TOolkit) - a software suite developed by Scott Ransom for pulsar search and analysis
+* **[PRESTO](https://github.com/scottransom/presto) (PulsaR Exploration and Search TOolkit)** - a software suite developed by Scott Ransom for pulsar search and analysis
 * **Modulation Index** - normalized standard deviation of intensity across frequency
 * **Dynamic Spectrum** - intensity as a function of time and frequency
+* **psrfits** - 
 * **[PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2)** - The PALFA project searches for radio pulsars using the Arecibo Observatory and a pipeline maintained by astronomers including Robert Wharton and Laura Spitler
 * **`rsw_pipeline`** - Robert Wharton's pipeline as adapted from the [PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2) streamlined to search for single pulses.
 * **`spitler_pipeline`** - A complete re-production of the [PALFA2 pipeline as adapted by Laura Spitler](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2), but based on the condensed [rsw_pipeline](https://github.com/federatedcloud/FRB_pipeline/tree/master/rsw_pipeline#rsw_pipeline).
@@ -27,7 +28,7 @@ We will provide a pipeline to search the data, which takes as input templates fo
 # System Overview
 
 ## Aristotle Federated Cloud
-
+This project is [one scientific use case](https://federatedcloud.org/science/usecasetransients.php) out of [eight](https://federatedcloud.org/science/index.php) that are being utilized to demonstrate the power of cloud computing for scientific research as part of the [Aristotle Federated Cloud](https://federatedcloud.org/) project.  This is a joint effort between [Cornell University CAC](https://www.cac.cornell.edu/), the [University at Buffalo CCR](https://www.buffalo.edu/ccr.html), and the [University of California Santa Barbara Department of Computer Science](https://www.cs.ucsb.edu/).
 
 ## Container
 
@@ -81,15 +82,23 @@ processing a typical single 268s beam of the PALFA dataset will take 1-2 core-ho
 
 ## Functional Requirements
 
-* Will be written in Python 3.6
-* Will be compatible with a recent version of PRESTO
-* Will generate dynamic spectra for user inspection
-* Will operate on standard astrophysical data so as to be compatible with data from multiple telescopes
-* Will run on combined files
-* Will include candidate metrics and implement them for candidate scoring
+* Must be written in Python 3.6
+* Must be compatible with a recent version of PRESTO
+* Must generate dynamic spectra for user inspection
+* Must operate on standard astrophysical data so as to be compatible with data from multiple telescopes
+* Must run on combined files
+** explain combined files?
+* Must include candidate metrics and implement them for candidate scoring
 * Will write selected candidates using a threshold based on user provided specs 
 * Will eliminate candidates caused by RFI 
 
+* Must be modular
+**
+** 
+
+* Must be configurable
+** 
+** 
 
 
 
