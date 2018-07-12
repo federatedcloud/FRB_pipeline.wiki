@@ -6,7 +6,7 @@
 
 # Definitions
 * **PRESTO** (Pulsar Exploration and Search Toolkit) - a software suite developed by Scott Ransom for pulsar search and analysis
-* **Modulation Index** - normalized standard deviation of the intensity over frequency
+* **Modulation Index** - normalized standard deviation of intensity across frequency
 * **Dynamic Spectrum** - intensity as a function of time and frequency
 
 # System Overview
@@ -70,7 +70,7 @@ Containerized so people can get the code easily to use elsewhere.  Cloud instanc
 * Will be written in Python 3.6
 * Will be compatible with a recent version of PRESTO
 * Will generate dynamic spectra for user inspection
-* Will operate on standard astrophysical data such as PSRfits files
+* Will operate on standard astrophysical data so as to be compatible with data from multiple telescopes
 * Will run on combined files
 * Will include candidate metrics and implement them for candidate scoring
 * Will write selected candidates using a threshold based on user provided specs 
