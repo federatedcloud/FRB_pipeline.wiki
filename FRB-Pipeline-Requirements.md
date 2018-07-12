@@ -103,11 +103,27 @@ The software for this pipeline, including any necessary dependencies, will be av
     * FITS files that need to be combined (such as Arecibo data)
     * FITS files that have been combined
 * Must be modular
-    * a
-    * b
-* Must be configurable
-    * c
-    * d
+    * Each method must be able to be optionally turned on or off
+    * Each method must have self-contained functionality
+    * Users must be able to create and add new methods/modules
+* Must be configurable via a configuration file
+    * Configuration file must detail which methods are run and in which order
+    * Configuration file must allow parameters used in methods/algorithms to be adjusted by user
+    * Pipeline must read configuration file
+    * Pipeline must load necessary modules based on configuration file
+    * Pipeline must run methods in order specified in configuration file
+    * Pipeline must accommodate a variety of parameter inputs in configuration file
+* Must pass inputs and outputs of methods between the pipeline and other methods
+    * Each method must take in a dictionary as a parameter
+    * Each method must return a dictionary as an output
+    * Each method must write any data that will be necessary to other methods into the dictionary
+    * Each method must be able to obtain necessary input data from the dictionary
+* Error checking
+    * Must check configuration file inputs for basic errors
+    * Must generate error logs for all methods/modules that were run
+* Time summary
+    * Must measure the time profile of each method run
+    * Must optionally output time summary for each run
 
 ### Find and Remove RFI
 * e
@@ -120,7 +136,7 @@ The software for this pipeline, including any necessary dependencies, will be av
 * Must eliminate candidates caused by RFI 
 
 ### Display Candidates
-Must optionally generate output for user inspection of candidates:
+* Must optionally generate output for user inspection of candidates:
     * Candidate metrics
     * Candidate score (modulation index, etc.)
     * Dynamic Spectra
