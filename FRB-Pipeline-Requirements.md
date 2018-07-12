@@ -6,14 +6,6 @@ Laura Spitler discovered another FRB in Arecibo pulsar survey data during her ti
 # Purpose
 A new software pipeline will be written to assist researchers in searching for single pulse candidates amongst pulsar survey data and filtering those candidates based on their desired criteria.  Previous methods used in the PALFA2 pipeline and the methods that Laura Spitler developed will be made available as part of the pipeline.  The entire process of the pipeline with be configurable by the user for each search.  Existing algorithms and user-designed algorithms will be interchangeable, and the order of process steps will be defined by the user.  Furthermore, algorithms will be able to be tuned and adjusted to ideal search criteria by the user.  These features will enable continued searches for FRBs, as well as expand the possible types of searches that can be done.
 
-
-
-
-The proposed research is the provision of a data set and pipeline that can be searched, by members of PALFA and the astronomical community, for transient phenomena according to whatever templates they chose.
-
-We will provide a pipeline to search the data, which takes as input templates for the events to be searched in the time-frequency plane, as an extension of the existing "single-pulse" search pipeline of Spitler and Cordes
-
-
 # Definitions
 * **Fast Radio Bursts (FRBs)** - rare astrophysical phenomena that occur as transient high energy pulses or bursts in radio astronomy data
 * **Radio Frequency Interference (RFI)** - 
@@ -23,7 +15,7 @@ We will provide a pipeline to search the data, which takes as input templates fo
 * **psrfits** - 
 * **[PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2)** - The PALFA project searches for radio pulsars using the Arecibo Observatory and a pipeline maintained by astronomers including Robert Wharton and Laura Spitler
 * **`rsw_pipeline`** - Robert Wharton's pipeline as adapted from the [PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2) streamlined to search for single pulses.
-* **`spitler_pipeline`** - A complete re-production of the [PALFA2 pipeline as adapted by Laura Spitler](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2), but based on the condensed [rsw_pipeline](https://github.com/federatedcloud/FRB_pipeline/tree/master/rsw_pipeline#rsw_pipeline).
+* **`spitler_pipeline`** - A complete re-production plus automation of the [PALFA2 pipeline as adapted by Laura Spitler](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2), but based on the condensed [rsw_pipeline](https://github.com/federatedcloud/FRB_pipeline/tree/master/rsw_pipeline#rsw_pipeline).
 
 # System Overview
 
