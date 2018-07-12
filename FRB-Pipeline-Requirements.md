@@ -55,9 +55,8 @@ The software for this pipeline, including any necessary dependencies, will be av
 * The container will be available on Docker Hub
 
 ## Portability
-Containerized so people can get the code easily to use elsewhere.  Cloud instance doesn't need to move.
-
-this project is extensible to operation on data from other current telescopes, such as the Green Bank Telescope, the Jansky Very Large Array, the Parkes Observatory and others, in addition to the next generation of radio telescopes such as Meerkat and the Square Kilometer Array
+* Pipeline software will be containerized to increase portability for use by members of PALFA and the astronomical community
+* This project is extensible to operation on data from other current telescopes, such as the Green Bank Telescope, the Jansky Very Large Array, the Parkes Observatory and others, in addition to the next generation of radio telescopes such as Meerkat and the Square Kilometer Array
 
 ## Security
 **TODO** 
