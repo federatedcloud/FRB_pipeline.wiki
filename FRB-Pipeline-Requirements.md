@@ -47,7 +47,7 @@ The software for this pipeline, including any necessary dependencies, will be av
 # Specific Requirements
 
 ## External Interface
-How users will access it on the cloud.
+**TODO** How users will access it on the cloud.
 
 ## Availability
 * An instance of the pipeline will be hosted on Aristotle for scientists to use on existing data to search for FRBs
@@ -60,7 +60,7 @@ Containerized so people can get the code easily to use elsewhere.  Cloud instanc
 this project is extensible to operation on data from other current telescopes, such as the Green Bank Telescope, the Jansky Very Large Array, the Parkes Observatory and others, in addition to the next generation of radio telescopes such as Meerkat and the Square Kilometer Array
 
 ## Security
-
+**TODO** 
 
 ## Database
 The raw dataset is currently 240TB, accumulated from 210,000 on-sky "beams"; a reduction by a factor of 2 in frequency resolution and 4 in time resolution is sufficient for discovering or confirming novel transient events with existing pipelines and will allow the dataset to be reduced to 30TB, with a corresponding eightfold reduction in processing time.  Additional data will accumulate at 3-5TB per year. 
@@ -69,10 +69,10 @@ The raw dataset is currently 240TB, accumulated from 210,000 on-sky "beams"; a r
 processing a typical single 268s beam of the PALFA dataset will take 1-2 core-hours
 
 ## Reliability
-
+**TODO** 
 
 ## Maintainability
-
+**TODO** 
 
 ## Functional Requirements
 
@@ -83,16 +83,16 @@ processing a typical single 268s beam of the PALFA dataset will take 1-2 core-ho
 * Must run on combined files
 ** explain combined files?
 * Must include candidate metrics and implement them for candidate scoring
-* Will write selected candidates using a threshold based on user provided specs 
-* Will eliminate candidates caused by RFI 
+* Must write selected candidates using a threshold based on user provided specs 
+* Must eliminate candidates caused by RFI 
 
 * Must be modular
-**
-** 
+    *
+    * 
 
 * Must be configurable
-** 
-** 
+    * 
+    * 
 
 
 
