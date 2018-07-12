@@ -1,10 +1,7 @@
 # Background
 The detection of Fast Radio Bursts (FRBs) first began in 2007 when Duncan Lorimer and his student David Narkevic discovered a transient high energy burst in the archive data from a pulsar survey.  As a result, FRBs are often called Lorimer Bursts or radio transients.  It has since been discovered that these phenomena sometimes repeat, though their origin has not been explicitly discovered.  FRBs are a current area of interest to radio astronomers for continued discovery and study.
 
-Laura Spitler discovered another FRB in Arecibo pulsar survey data during her time as a PhD student at Cornell University working with Jim Cordes and Shami Chatterjee.  
-
-Laura's pipeline
-modulation index
+Laura Spitler discovered another FRB in Arecibo pulsar survey data during her time as a PhD student at Cornell University working with Jim Cordes and Shami Chatterjee.  She developed a modification to the PALFA2 pipeline to search for candidate single pulses within the data and calculate the modulation index to filter out candidates from RFI sources.  Her pipeline is now an established method to search for FRBs, and more methods continue to be explored.
 
 # Purpose
 A new software pipeline will be written to assist in the ...
