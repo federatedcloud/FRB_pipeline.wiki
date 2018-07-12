@@ -12,7 +12,7 @@ A new software pipeline will be written to assist researchers in searching for s
 * **[PRESTO](https://github.com/scottransom/presto) (PulsaR Exploration and Search TOolkit)** - a software suite developed by Scott Ransom for pulsar search and analysis
 * **Modulation Index** - normalized standard deviation of intensity across frequency
 * **Dynamic Spectrum** - intensity as a function of time and frequency
-* **psrfits** - a standard FITS-based format for pulsar data files. Both mean pulse profile and streamed multi-channel full-polarisation data are supported. 
+* **[psrfits](http://www.atnf.csiro.au/people/pulsar/index.html?n=Main.Psrfits)** - a standard data storage format for pulsar data files based on the [FITS standard](https://fits.gsfc.nasa.gov/fits_overview.html). Both mean pulse profile and streamed multi-channel full-polarisation data are supported. 
 * **[PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2)** - The PALFA project searches for radio pulsars using the Arecibo Observatory and a pipeline maintained by astronomers including Robert Wharton and Laura Spitler
 * **`rsw_pipeline`** - Robert Wharton's pipeline as adapted from the [PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2) streamlined to search for single pulses.
 * **`spitler_pipeline`** - A complete re-production plus automation of the [PALFA2 pipeline as adapted by Laura Spitler](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2), but based on the condensed [rsw_pipeline](https://github.com/federatedcloud/FRB_pipeline/tree/master/rsw_pipeline#rsw_pipeline).
