@@ -126,7 +126,8 @@ The software for this pipeline, including any necessary dependencies, will be av
     * Must optionally output time summary for each run
 
 ### Find and Remove RFI
-* e
+* Must optionally use the `rfifind` method from PRESTO
+* Must optionally generate a mask and/or masked dynamic spectra
 
 ### Find Candidates
 * Must produce search results including candidate metrics
@@ -141,3 +142,6 @@ The software for this pipeline, including any necessary dependencies, will be av
     * Candidate score (modulation index, etc.)
     * Dynamic Spectra
     * Plots
+
+### Clean-Up
+**TODO**
