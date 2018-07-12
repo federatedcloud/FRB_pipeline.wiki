@@ -31,7 +31,7 @@ We will provide a pipeline to search the data, which takes as input templates fo
 This project is [one scientific use case](https://federatedcloud.org/science/usecasetransients.php) out of [eight](https://federatedcloud.org/science/index.php) that are being utilized to demonstrate the power of cloud computing for scientific research as part of the [Aristotle Federated Cloud](https://federatedcloud.org/) project.  This is a joint effort between [Cornell University CAC](https://www.cac.cornell.edu/), the [University at Buffalo CCR](https://www.buffalo.edu/ccr.html), and the [University of California Santa Barbara Department of Computer Science](https://www.cs.ucsb.edu/).
 
 ## Container
-
+The software for this pipeline, including any necessary dependencies, will be available as a single Docker container via [Docker Hub](https://hub.docker.com/).
 
 ## Pipeline Software
 1. Set-up
