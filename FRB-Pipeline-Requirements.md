@@ -85,7 +85,9 @@ The software for this pipeline, including any necessary dependencies, will be av
 * This project is extensible to operation on data from other current telescopes, such as the Green Bank Telescope, the Jansky Very Large Array, the Parkes Observatory and others, in addition to the next generation of radio telescopes such as Meerkat and the Square Kilometer Array
 
 ## Security
-**TODO** 
+**TODO** Add more to this section
+* Software has no security, and relies on the container/VM host security
+* Data access is based on user permissions
 
 ## Database
 * The tracking database shall record all production runs, including the parameters, configuration and the input file list
