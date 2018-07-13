@@ -28,6 +28,7 @@
 * **[PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2)** - The PALFA project searches for radio pulsars using the Arecibo Observatory and a pipeline maintained by astronomers including Robert Wharton and Laura Spitler
 * **`rsw_pipeline`** - Robert Wharton's pipeline as adapted from the [PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2) streamlined to search for single pulses.
 * **`spitler_pipeline`** - A complete re-production plus automation of the [PALFA2 pipeline as adapted by Laura Spitler](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2), but based on the condensed [rsw_pipeline](https://github.com/federatedcloud/FRB_pipeline/tree/master/rsw_pipeline#rsw_pipeline).
+* **Production** - The code in full operational mode. Requirements specified for production run need not be met during prototyping.
 
 # Background
 The detection of Fast Radio Bursts (FRBs) first began in 2007 when Duncan Lorimer and his student David Narkevic discovered a transient high energy burst in the archive data from a pulsar survey.  As a result, FRBs are often called Lorimer Bursts or radio transients.  It has since been discovered that these phenomena sometimes repeat, though their origin has not been explicitly discovered.  FRBs are a current area of interest to radio astronomers for continued discovery and study.
@@ -56,7 +57,7 @@ Tasks which may be performed
 
 1. Find and Remove RFI (optional)
     * Pipeline detects interference and contaminated frequency channels 
-    * Creates a mask that can be used to discard candidates that are RFI
+    * Creates a mask or other list that can be used to discard candidates that are RFI
 
 2. Find Candidates
     * Pipeline uses user-provided rules and specs to search for signals potentially caused by astrophysical sources
@@ -71,11 +72,13 @@ Tasks which may be performed
 # Specific Requirements
 
 ## External Interface
-**TODO** How users will access it on the cloud.
+* Users shall run the pipeline from the command line by ssh into the VM or Docker container hosting the code
+* Production runs shall take as input a list of raw data files to process
+
 
 ## Availability
 * An instance of the pipeline will be hosted on Aristotle for scientists to use on new and existing data to search for FRBs
-* All software written for the pipeline will be free and open source available on github
+* All software written for the pipeline will be free and open source available on github (BSD-3 preferred)
 * The container will be available on Docker Hub
 
 ## Portability
@@ -86,13 +89,14 @@ Tasks which may be performed
 **TODO** 
 
 ## Database
-**TODO** The raw dataset is currently 240TB, accumulated from 210,000 on-sky "beams"; a reduction by a factor of 2 in frequency resolution and 4 in time resolution is sufficient for discovering or confirming novel transient events with existing pipelines and will allow the dataset to be reduced to 30TB, with a corresponding eightfold reduction in processing time.  Additional data will accumulate at 3-5TB per year. 
+* The tracking database shall record all production runs, including the parameters, configuration and the input file list
+* The tracking database shall record either the location of the payload of all output data products
 
 ## Performance
 **TODO** In production, processing a typical single 268s beam of the PALFA dataset will take 1-2 core-hours.
 
 ## Reliability
-**TODO** Should produce the same results for the same configuration run on the same data.
+* Subsequent runs with the same configuration shall produce the same results as the prior run on the same data.
 
 ## Maintainability
 **TODO**
@@ -161,6 +165,7 @@ Tasks which may be performed
 
 * An activity log for a given run of the code shall be recorded
 * The activity log shall minimally include all the parameters needed to re-run the analysis, and a full list of all data products produced by that run
+* The activity log shall be uploaded to a tracking database
 
 ### Clean-Up
 * All intermediary data products, defined as all data products not specified as output, shall be removed from disk at the end of a production run of the code
