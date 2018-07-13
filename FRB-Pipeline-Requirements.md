@@ -100,7 +100,7 @@ The software for this pipeline, including any necessary dependencies, will be av
 * Subsequent runs with the same configuration shall produce the same results as the prior run on the same data.
 
 ## Maintainability
-**TODO**
+* Python code must be written to follow [PEP8 standards](https://www.python.org/dev/peps/pep-0008/)
 
 ## Functional Requirements
 
