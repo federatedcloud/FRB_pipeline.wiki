@@ -46,23 +46,27 @@ This project is [one scientific use case](https://federatedcloud.org/science/use
 The software for this pipeline, including any necessary dependencies, will be available as a single Docker container via [Docker Hub](https://hub.docker.com/).
 
 ## Pipeline Software
-1. Set-up
-    * Pipeline reads a configuration file (config) provided by user
-    * Set up directories based on config for candidate search
 
-2. Find and Remove RFI (optional)
+Every run: Set-up
+    * Pipeline reads a configuration file (config) provided by user. The config file specifies which operations to carry out on the data, in the form of Python module names and, optionally, specified input parameter values
+    * Set up directories based on config for candidate search
+    * Pipeline code executes the specified processing modules, maintaining state and passing output from modules to other modules if necessary
+
+Tasks which may be performed
+
+1. Find and Remove RFI (optional)
     * Pipeline detects interference and contaminated frequency channels 
     * Creates a mask that can be used to discard candidates that are RFI
 
-3. Find Candidates
-    * Pipeline uses user-provided rules and specs to search for single pulses potentially caused by astrophysical sources
+2. Find Candidates
+    * Pipeline uses user-provided rules and specs to search for signals potentially caused by astrophysical sources
 
-4. Score Candidates
-    * Pipeline inspects and classifies each of the found single pulse candidates
-    * Calculates the modulation index as a way to rank the found candidates
+3. Score Candidates
+    * Pipeline inspects and classifies each of the found signal candidates
+        * Classification may include, eg, calculation of the modulation index for each signal candidate
 
-5. Display Candidates
-    * Pipeline produces dynamic spectra for user inspection
+4. Display Candidates
+    * Pipeline produces, eg, dynamic spectra or other plots, for user inspection
 
 # Specific Requirements
 
@@ -85,7 +89,7 @@ The software for this pipeline, including any necessary dependencies, will be av
 **TODO** The raw dataset is currently 240TB, accumulated from 210,000 on-sky "beams"; a reduction by a factor of 2 in frequency resolution and 4 in time resolution is sufficient for discovering or confirming novel transient events with existing pipelines and will allow the dataset to be reduced to 30TB, with a corresponding eightfold reduction in processing time.  Additional data will accumulate at 3-5TB per year. 
 
 ## Performance
-**TODO** processing a typical single 268s beam of the PALFA dataset will take 1-2 core-hours
+**TODO** In production, processing a typical single 268s beam of the PALFA dataset will take 1-2 core-hours.
 
 ## Reliability
 **TODO** Should produce the same results for the same configuration run on the same data.
@@ -138,12 +142,12 @@ The software for this pipeline, including any necessary dependencies, will be av
 * Must optionally employ user-defined candidate search(es)
 * Must produce and store search results (including candidate metrics) in a candidate list
 
-### Score Candidates
-* Must eliminate candidates caused by RFI
+### Classify/Score Candidates
+* Must include one or more classifications which identify candidates as caused by RFI
 * Must optionally perform the modulation index calculation
     * Must be able to write a masked dynamic spectra
     * Must be able to combine `.singlepulse` files
-* Must be extensible to other candidate scoring algorithms
+* Must be extensible to other candidate scoring algorithms as specified in the config file
 * Must reduce selected candidates list based on method-defined or user-defined criteria
 
 ### Display Candidates
@@ -153,5 +157,10 @@ The software for this pipeline, including any necessary dependencies, will be av
     * Dynamic Spectra
     * Plots
 
+### Logging
+
+* An activity log for a given run of the code shall be recorded
+* The activity log shall minimally include all the parameters needed to re-run the analysis, and a full list of all data products produced by that run
+
 ### Clean-Up
-**TODO**
+* All intermediary data products, defined as all data products not specified as output, shall be removed from disk at the end of a production run of the code
