@@ -55,6 +55,8 @@ The software for this pipeline, including any necessary dependencies, will be av
 
 ### Tasks which may be performed
 
+* Data pre-preprocessing
+    * Might include smoothing, decimation, etc
 * Find and Remove RFI (optional)
     * Pipeline detects interference and contaminated frequency channels 
     * Creates a mask or other list that can be used to discard candidates that are RFI
