@@ -92,7 +92,9 @@ The software for this pipeline, including any necessary dependencies, will be av
 * The tracking database shall record either the location of the payload of all output data products
 
 ## Performance
-**TODO** In production, processing a typical single 268s beam of the PALFA dataset will take 1-2 core-hours.
+* In production, ideal processing of a typical single 268s beam of the PALFA dataset will take 1-2 core-hours, subject to the performance of the user-defined methods
+* Pipeline overhead must be no more than 5% of total run time
+* User-defined method performance is up to the user
 
 ## Reliability
 * Subsequent runs with the same configuration shall produce the same results as the prior run on the same data.
