@@ -48,25 +48,22 @@ The software for this pipeline, including any necessary dependencies, will be av
 
 ## Pipeline Software
 
-Every run: Set-up
-    * Pipeline reads a configuration file (config) provided by user. The config file specifies which operations to carry out on the data, in the form of Python module names and, optionally, specified input parameter values
-    * Set up directories based on config for candidate search
-    * Pipeline code executes the specified processing modules, maintaining state and passing output from modules to other modules if necessary
+### Every run: Set-up
+* Pipeline reads a configuration file (config) provided by user. The config file specifies which operations to carry out on the data, in the form of Python module names and, optionally, specified input parameter values
+* Set up directories based on config for candidate search
+* Pipeline code executes the specified processing modules, maintaining state and passing output from modules to other modules if necessary
 
-Tasks which may be performed
+### Tasks which may be performed
 
-1. Find and Remove RFI (optional)
+* Find and Remove RFI (optional)
     * Pipeline detects interference and contaminated frequency channels 
     * Creates a mask or other list that can be used to discard candidates that are RFI
-
-2. Find Candidates
+* Find Candidates
     * Pipeline uses user-provided rules and specs to search for signals potentially caused by astrophysical sources
-
-3. Score Candidates
+* Score Candidates
     * Pipeline inspects and classifies each of the found signal candidates
         * Classification may include, eg, calculation of the modulation index for each signal candidate
-
-4. Display Candidates
+* Display Candidates
     * Pipeline produces, eg, dynamic spectra or other plots, for user inspection
 
 # Specific Requirements
