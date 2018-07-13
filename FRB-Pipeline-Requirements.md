@@ -133,7 +133,7 @@ The software for this pipeline, including any necessary dependencies, will be av
 ### Find Candidates
 * Must optionally use the `prepsubband` and `single_pulse_search` methods from PRESTO
 * Must optionally use the flood fill algorithm
-* Must optionally use the friend-of-friends algorith
+* Must optionally use the friend-of-friends algorithm
 * Must be extensible to other candidate search algorithms
 * Must optionally employ user-defined candidate search(es)
 * Must produce and store search results (including candidate metrics) into a candidate list
