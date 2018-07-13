@@ -136,7 +136,7 @@ The software for this pipeline, including any necessary dependencies, will be av
 * Must optionally use the friend-of-friends algorithm
 * Must be extensible to other candidate search algorithms
 * Must optionally employ user-defined candidate search(es)
-* Must produce and store search results (including candidate metrics) into a candidate list
+* Must produce and store search results (including candidate metrics) in a candidate list
 
 ### Score Candidates
 * Must eliminate candidates caused by RFI
