@@ -3,7 +3,6 @@
 For now, this is just a space to begin developing the new FRB pipeline.  This pipeline is based off the Laura Spitler PALFA pipeline.  It is being developed as part of the [Aristotle Federated Cloud Radio Transients Use Case](https://federatedcloud.org/science/usecasetransients.php#).
 
 ## On this Wiki
-* [[Using the spitler_pipeline]] - To help you get started running the old pipeline on the new container.
 * [[To Do]] - An attempt at a complete list of current tasks.  Also see the [Issues tab](https://github.com/federatedcloud/FRB_pipeline/issues) for a shortlist of what's being implemented.
 * [[Issues]] - Problems and roadblocks
 
