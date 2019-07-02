@@ -27,7 +27,7 @@
 * **[PRESTO](https://github.com/scottransom/presto) (PulsaR Exploration and Search TOolkit)** - a software suite developed by Scott Ransom for pulsar search and analysis
 * **[PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2)** - The PALFA project searches for radio pulsars using the Arecibo Observatory and a pipeline maintained by astronomers including Robert Wharton and Laura Spitler
 * **`rsw_pipeline`** - Robert Wharton's pipeline as adapted from the [PALFA2 pipeline](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2) streamlined to search for single pulses.
-* **`spitler_pipeline`** - A complete re-production plus automation of the [PALFA2 pipeline as adapted by Laura Spitler](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2), but based on the condensed [rsw_pipeline](https://github.com/federatedcloud/FRB_pipeline/tree/master/rsw_pipeline#rsw_pipeline).
+* **[`spitler_pipeline`](https://github.com/federatedcloud/spitler_pipeline)** - A complete re-production plus automation of the [PALFA2 pipeline as adapted by Laura Spitler](https://github.com/federatedcloud/transients_pipeline2#transients_pipeline2), but based on the condensed [rsw_pipeline](https://github.com/federatedcloud/FRB_pipeline/tree/master/rsw_pipeline#rsw_pipeline).
 * **Production** - The code in full operational mode. Requirements specified for production run need not be met during prototyping.
 
 # Background
@@ -85,7 +85,6 @@ The software for this pipeline, including any necessary dependencies, will be av
 * This project is extensible to operation on data from other current telescopes, such as the Green Bank Telescope, the Jansky Very Large Array, the Parkes Observatory and others, in addition to the next generation of radio telescopes such as Meerkat and the Square Kilometer Array
 
 ## Security
-**TODO** Add more to this section
 * Software has no security, and relies on the container/VM host security
 * Data access is based on user permissions
 
